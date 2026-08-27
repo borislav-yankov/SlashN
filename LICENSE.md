@@ -1,4 +1,4 @@
-# SlashN License
+# SlashN Custom License (Non-OSI)
 
 People are freely allowed to use SlashN for personal and commercial projects under the following conditions:
 
