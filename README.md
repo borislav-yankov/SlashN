@@ -24,7 +24,7 @@ Once SlashN is installed, use `slashn --version` to check the version. (If an er
 
 ## Help
 
-For anything not understanded, type `slashn --document` to pull up the Documentation. You can also use `slashn --help`.
+For anything not understood, type `slashn --document` to pull up the Documentation. You can also use `slashn --help`.
 
 ## Credits
 SlashN is a project made by Borislav Yankov.
