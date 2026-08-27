@@ -6,7 +6,11 @@ SlashN is a Python-based programming language that has built-in Python support. 
 
 ### Requirements
 
-SlashN **only requires Python version 3.12.10 or higher and Git to be installed.** For installing Python, head to [python.org's Download Page](https://www.python.org/downloads/) For downloading Git, go to [git-scm.com's Install Page.](https://git-scm.com/install)
+SlashN requirements/dependencies: 
+ - Python version 3.12.10 or higher
+ - Git to be installed.
+
+For installing Python, head to [python.org's Download Page.](https://www.python.org/downloads/) For downloading Git, go to [git-scm.com's Install Page.](https://git-scm.com/install)
 
 ### Installing
 
