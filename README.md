@@ -1,2 +1,29 @@
 # SlashN
-A custom language made in Python that has backwards-compatability with Python.
+
+SlashN is a Python-based programming language that has built-in Python support. It can be used freely by anyone. For more information on how people can use SlashN, view the LICENSE.md file.
+
+## Getting Started
+
+### Requirements
+
+SlashN **only requires Python version 3.12.10 or higher and Git to be installed.** For installing Python, head to [python.org's Download Page](https://www.python.org/downloads/) For downloading Git, go to [git-scm.com's Install Page.](https://git-scm.com/install)
+
+### Installing
+
+Once having Git, clone the repository in whatever directory needed. (Advice: use `cd <PATH>` to go to the desired path. It's best to go to `C:\Users\User\AppData\Local` for installation.) Then run: 
+```
+git clone https://github.com/borislav-yankov/SlashN
+```
+### Executing SlashN files
+
+Once SlashN is installed, use `slashn --version` to check the version. (If an error appears, try installing it again.) To execute `.sn` files (SlashN files), use `slashn <FILE>`
+
+## Help
+
+For anything not understanded, type `slashn --document` to pull up the Documentation. You can also use `slashn --help`.
+
+## Credits
+SlashN is a project made by Borislav Yankov.
+
+## License
+SlashN uses a custom license viewable in LICENSE.md.
