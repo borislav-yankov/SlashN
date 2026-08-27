@@ -26,4 +26,4 @@ For anything not understanded, type `slashn --document` to pull up the Documenta
 SlashN is a project made by Borislav Yankov.
 
 ## License
-SlashN uses the [Apache 2.0 license[(./LICENSE) with additional requirements - see [NOTICE-ADDENDUM.md](./NOTICE-ADDENDUM.md)
+SlashN uses the [Apache 2.0 license](./LICENSE) with additional requirements - see [NOTICE-ADDENDUM.md](./NOTICE-ADDENDUM.md)
