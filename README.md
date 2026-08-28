@@ -1,6 +1,6 @@
 # SlashN
 
-SlashN is a Python-based programming language that has built-in Python support. It can be used freely by anyone. For more information on how people can use SlashN, view the LICENSE.md file.
+SlashN is a Python-based programming language that has built-in Python support. It can be used freely by anyone. For more information on how people can use SlashN, view the [License]([LICENSE](https://github.com/borislav-yankov/SlashN/blob/main/README.md#license)) part of this README.md.
 
 ## Getting Started
 
@@ -31,6 +31,7 @@ SlashN is a project made **only** by Borislav Yankov.
 
 ## License
 SlashN uses the [Apache 2.0 license](./LICENSE) with additional requirements - see [NOTICE-ADDENDUM.md](./NOTICE-ADDENDUM.md)
+By using the SlashN language or any products related to the SlashN language, you agree with the [Apache 2.0 license](./LICENSE) and the additional addendum in [NOTICE-ADDENDUM.md](./NOTICE-ADDENDUM.md)
 
 ---
 
