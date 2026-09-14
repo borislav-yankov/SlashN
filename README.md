@@ -27,7 +27,7 @@ Once SlashN is installed, use `slashn --version` to check the version. (If an er
 For anything not understood, type `slashn --document` to pull up the Documentation. You can also use `slashn --help`.
 
 ## Credits
-SlashN is a project made **only** by Borislav Yankov.
+SlashN is a project made **only** by Borislav Yankov. Anyone is free to make branches to this repository or to make changes in installed copies (I mean... it *is* yours after all)
 
 ## License
 SlashN uses the [Apache 2.0 license](./LICENSE) with additional requirements - see [NOTICE-ADDENDUM.md](./NOTICE-ADDENDUM.md)
